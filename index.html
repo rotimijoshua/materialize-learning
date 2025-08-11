@@ -7,6 +7,19 @@
     <link rel="stylesheet" href="css/materialize.css">
 </head>
 <body>
+    <div class="container ">
+        <h1>Slider</h1>
+        <div class="slider">
+            <ul class="slides">
+                <li><img class="responsive-img" src="img/beach3.jpg " alt=""></li>
+                <li><img class="responsive-img"  src="img/beach1.jpg" alt=""></li>
+                <li><img class="responsive-img" src="img/beach2.jpg" alt=""></li>
+                <li><img class="responsive-img" src="img/beach4.jpg" alt=""></li>
+            </ul>
+
+        </div>
+
+    </div>
     <div class="container grey lighten-4 z-depth-4  ">
     <h1 class="yellow center-align text-darken-4">Hello World</h1> 
     <p class=" right-align">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex molestiae laudantium at reiciendis. Quia, cupiditate dolores. Recusandae optio minus eos dolores facilis suscipit hic voluptas tempora ad libero placeat repellendus cum nihil omnis ducimus ipsum, quos, ex accusamus minima quis natus enim sed? Suscipit numquam rem libero, sunt dolorum expedita.</p> 
@@ -15,7 +28,126 @@
     <a class="purple btn-small orange-text" href="">button</a>
     <a class="purple btn-large orange-text" href="">button</a>
     <a class=" pulse purple btn-floating orange-text" href=""></a>
-
-</div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col s12  m6 l4">
+                <img class="responsive-img" src="img/beach4.jpg" alt=""></div>
+            <div class="col s12 m6 l4 ">
+                <img class="responsive-img" src="img/beach4.jpg" alt="">
+            </div>
+            <div class="col s12 m6 l4 hide-on-med-only>
+                <img class="card" src="img/beach4.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h1 class="purple-text"> Available items</h1>
+        <p>This items has been restocked</p>
+        <div class="row">
+            <div class="col s12 m6 l4">
+                <div class="card hoverable">
+                    <div class="card-image">
+                        <img src="img/cap.jpg" class="responsive-img materialboxed" alt="">
+                    </div>
+                    <div class="card-content">
+                        <span class="purple-text">Purple Cap by Maxxx G</span>
+                        <p>Designed with the finest silk materials, just for you</p>
+                    </div>
+                    <div class="card-action">
+                        <a class="btn-small"> Buy Now</a>
+                        <a href="">Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card hoverable">
+                    <div class="card-image">
+                        <img src="img/bag.jpg" class="responsive-img materialboxed" alt="">
+                    </div>
+                    <div class="card-content">
+                        <span class="green-text">Purple Bag by Maxxx G</span>
+                        <p>Designed with the finest silk materials, just for you</p>
+                    </div>
+                    <div class="card-action">
+                        <a class="btn-small"> Buy Now</a>
+                        <a href="">Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card hoverable">
+                    <div class="card-image">
+                        <img src="img/sneakers.jpg" class="responsive-img materialboxed" alt="">
+                    </div>
+                    <div class="card-content">
+                        <span class="brown-text"> Sneakers by Maxxx G</span>
+                        <p>Designed with the finest silk materials, just for you</p>
+                    </div>
+                    <div class="card-action">
+                        <a class="btn-small"> Buy Now</a>
+                        <a href="">Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card hoverable">
+                    <div class="card-image">
+                        <img src="img/chain.jpg" class="responsive-img materialboxed" alt="">
+                    </div>
+                    <div class="card-content">
+                        <span class="brown-text"> Chains by Rotexxx</span>
+                        <p>Designed with the finest silk materials, just for you</p>
+                    </div>
+                    <div class="card-action">
+                        <a class="btn-small"> Buy Now</a>
+                        <a href="">Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card hoverable">
+                    <div class="card-image">
+                        <img src="img/eyeglasses.jpg" class="responsive-img materialboxed" alt="">
+                    </div>
+                    <div class="card-content">
+                        <span class="yellow-text"> Dark Sun glasses by Rotexxx</span>
+                        <p>Designed with the finest silk materials, just for you</p>
+                    </div>
+                    <div class="card-action">
+                        <a class="btn-small"> Buy Now</a>
+                        <a href="">Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card hoverable">
+                    <div class="card-image">
+                        <img src="img/earpods.jpg" class="responsive-img materialboxed" alt="">
+                    </div>
+                    <div class="card-content">
+                        <span class="brown-text"> Sound proof and glowing earpods by Chibs netti</span>
+                        <p>Designed with the finest silk materials, just for you</p>
+                    </div>
+                    <div class="card-action">
+                        <a class="btn-small"> Buy Now</a>
+                        <a href="">Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
+<script src="js/jquery.js"></script>
+<script src="js/materialize.js"></script>
+<script>
+    $(document).ready(function(){
+        $('.materialboxed').materialbox();
+        $('.slider').slider({
+            height: 300,
+            indicators:false,
+            interval:2000
+        });
+    })
+</script>
 </html>
